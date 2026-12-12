@@ -1,2 +1,2 @@
-# wallpapers
-Change your wallpaper to on available on https://wtdawson.photography/
+# Wallpapers
+Change your wallpaper to one available on https://wtdawson.photography/
